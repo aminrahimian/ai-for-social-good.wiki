@@ -6,4 +6,4 @@
 
 ***
 
-It is time to start your journey here! Wish you will become masterful in utilizing Machine Learning tools and understand the ethical problems they may cause.
+It is time to **[START YOUR JOURNEY HERE](https://github.com/aminrahimian/data-for-good/wiki/Contents)**! Wish you will become masterful in utilizing Machine Learning tools and understand the ethical problems they may cause.
