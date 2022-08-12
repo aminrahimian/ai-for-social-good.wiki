@@ -13,3 +13,5 @@
 ### 2.8 [Sentiment Analysis: Computer also understand emotions?](https://github.com/aminrahimian/data-for-good/blob/main/SentimentAnalysis.ipynb)
 ### 2.9 [Artificial Neural Network: The most human human](https://github.com/aminrahimian/data-for-good/blob/main/Artificial%20Neural%20Network.ipynb)
 ### 2.10 [GAN: I am not a ROBOT!](https://github.com/aminrahimian/data-for-good/blob/main/GAN_Tutorial.ipynb)
+## Part 3: Society and Ethics - 
+### 3.1 The spring-up and the prosperity of the digital economy
