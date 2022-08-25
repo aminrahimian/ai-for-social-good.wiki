@@ -1,6 +1,6 @@
 # Contents
 ## Part 1: Introduction and Preparation
-### 1.1 Background Introduction: Why dar
+### 1.1 Background Introduction
 ### 1.2 [Check equipment before our journey: The tutorials on the prerequisites of computer setups](https://github.com/aminrahimian/data-for-good/blob/main/Check%20Setup.ipynb)
 ## Part 2: Begin Algorithms as a Data Scientist
 ### 2.1 [Linear Regression: How do banks determine one's mortgage interest rate?](https://github.com/aminrahimian/data-for-good/blob/main/LinearRegressionMortgage.ipynb)
