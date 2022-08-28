@@ -8,7 +8,7 @@
 ### 2.3 [Logistic Regression: Find and predict your target customers](https://github.com/aminrahimian/data-for-good/blob/main/AdClickLogisticRegression.ipynb)
 ### 2.4 [Naive Bayes: Prevention is the panacea for maladies](https://github.com/aminrahimian/data-for-good/blob/main/Naive%20Bayes%20Heart%20Disease%20Prediction.ipynb)
 ### 2.5 [K-Nearest Neighbors: What to watch next?](https://github.com/aminrahimian/data-for-good/blob/main/KNearestNeighborMovieRecommender.ipynb)
-### 2.6 [Decision Tree: Don't be lost in the forest](https://github.com/aminrahimian/data-for-good/blob/main/PADrugOverdoseOutcomes(Desicion%20Tree).ipynb)
+### 2.6 [Decision Trees: Lost in the garden](https://github.com/aminrahimian/data-for-good/blob/main/PADrugOverdoseOutcomes(Desicion%20Tree).ipynb)
 ### 2.7 Word Embeddings and SVM
 > 2.7.1 [Man is to Computer Programmer as Woman is to Homemaker?](https://github.com/aminrahimian/data-for-good/blob/main/Word%20Embeddings%20and%20SVM.ipynb)
 
@@ -21,7 +21,7 @@
 ### 3.1 Privacy
 > 3.1.1 [What to watch next?](https://github.com/aminrahimian/data-for-good/blob/main/KNearestNeighborMovieRecommender.ipynb)
 
-> 3.1.2 [Don't be lost in the forest](https://github.com/aminrahimian/data-for-good/blob/main/PADrugOverdoseOutcomes(Desicion%20Tree).ipynb)
+> 3.1.2 [Lost in the garden](https://github.com/aminrahimian/data-for-good/blob/main/PADrugOverdoseOutcomes(Desicion%20Tree).ipynb)
 
 > 3.1.3 [Prevention is the panacea for maladies](https://github.com/aminrahimian/data-for-good/blob/main/Naive%20Bayes%20Heart%20Disease%20Prediction.ipynb)
 
