@@ -13,8 +13,8 @@
 > 2.7.1 [Man is to Computer Programmer as Woman is to Homemaker?](https://github.com/aminrahimian/data-for-good/blob/main/Word%20Embeddings%20and%20SVM.ipynb)
 
 > 2.7.2 [The Digital Auction](https://github.com/aminrahimian/data-for-good/blob/main/The%20Spring-up%20and%20the%20prosperity%20of%20the%20digital%20economy.ipynb)
-### 2.8 [Sentiment Analysis: Computer also understand emotions?](https://github.com/aminrahimian/data-for-good/blob/main/SentimentAnalysis.ipynb)
-### 2.9 [Artificial Neural Network: The most human human](https://github.com/aminrahimian/data-for-good/blob/main/Artificial%20Neural%20Network.ipynb)
+### 2.8 [Deep Learning: ](https://github.com/aminrahimian/data-for-good/blob/main/Artificial%20Neural%20Network.ipynb)
+### 2.9 [Sentiment Analysis, Transformers and The most human human](https://github.com/aminrahimian/data-for-good/blob/main/SentimentAnalysis.ipynb)
 ### 2.10 [GAN: I am not a ROBOT!](https://github.com/aminrahimian/data-for-good/blob/main/GAN_Tutorial.ipynb)
 ## Part 3: Society and Ethics - 
 
