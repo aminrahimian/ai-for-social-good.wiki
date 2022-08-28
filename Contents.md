@@ -42,6 +42,6 @@
 > 3.3.3 [The Digital Auction](https://github.com/aminrahimian/data-for-good/blob/main/The%20Spring-up%20and%20the%20prosperity%20of%20the%20digital%20economy.ipynb)
 
 ### 3.4 Games People Play
-> 3.4.1 [GAN: I am not a ROBOT!](https://github.com/aminrahimian/data-for-good/blob/main/GAN_Tutorial.ipynb)
+> 3.4.1 [GANs, AlphaZero, and DALL.E](https://github.com/aminrahimian/data-for-good/blob/main/GAN_Tutorial.ipynb)
 
 > 3.4.2 [Sentiment Analysis: Computer also understand emotions?](https://github.com/aminrahimian/data-for-good/blob/main/SentimentAnalysis.ipynb)
