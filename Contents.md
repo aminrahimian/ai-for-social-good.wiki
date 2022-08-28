@@ -31,7 +31,7 @@
 
 > 3.2.2 [How do banks determine one's mortgage interest rate?](https://github.com/aminrahimian/data-for-good/blob/main/LinearRegressionMortgage.ipynb)
 
-> 3.2.3 [The most human human](https://github.com/aminrahimian/data-for-good/blob/main/Artificial%20Neural%20Network.ipynb)
+> 3.2.3 [Machine Bias](https://github.com/aminrahimian/data-for-good/blob/main/Artificial%20Neural%20Network.ipynb)
 
 ### 3.3 The spring-up and the prosperity of the digital economy
 
