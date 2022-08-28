@@ -15,7 +15,7 @@
 > 2.7.2 [The Digital Auction](https://github.com/aminrahimian/data-for-good/blob/main/The%20Spring-up%20and%20the%20prosperity%20of%20the%20digital%20economy.ipynb)
 ### 2.8 [Deep Learning and Machine Bias](https://github.com/aminrahimian/data-for-good/blob/main/Artificial%20Neural%20Network.ipynb)
 ### 2.9 [Sentiment Analysis, Transformers and The most human human](https://github.com/aminrahimian/data-for-good/blob/main/SentimentAnalysis.ipynb)
-### 2.10 [GAN: I am not a ROBOT!](https://github.com/aminrahimian/data-for-good/blob/main/GAN_Tutorial.ipynb)
+### 2.10 [GANs, AlphaZero, and DALL.E](https://github.com/aminrahimian/data-for-good/blob/main/GAN_Tutorial.ipynb)
 ## Part 3: Society and Ethics - 
 
 ### 3.1 Privacy
