@@ -16,7 +16,7 @@
 ### 2.8 [Sentiment Analysis, Transformers and The most human human](https://github.com/aminrahimian/data-for-good/blob/main/SentimentAnalysis.ipynb)
 ### 2.9 [Deep Learning and Machine Bias](https://github.com/aminrahimian/data-for-good/blob/main/Artificial%20Neural%20Network.ipynb)
 ### 2.10 [GANs, AlphaZero, and DALL.E](https://github.com/aminrahimian/data-for-good/blob/main/GAN_Tutorial.ipynb)
-## Part 3: Society and Ethics - 
+## Part 3: Society and Ethics
 
 ### 3.1 Privacy
 > 3.1.1 [What to watch next?](https://github.com/aminrahimian/data-for-good/blob/main/KNearestNeighborMovieRecommender.ipynb)
