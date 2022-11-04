@@ -3,19 +3,19 @@
 ### 1.1 Background Introduction
 ### 1.2 [Check equipment before our journey: The tutorials on the prerequisites of computer setups](https://github.com/aminrahimian/data-for-good/blob/main/Check%20Setup.ipynb)
 ## Part 2: Begin Algorithms as a Data Scientist
-### 2.1 [Linear Regression: How do banks determine one's mortgage interest rate?](https://github.com/aminrahimian/data-for-good/blob/main/LinearRegressionMortgage.ipynb)
-### 2.2 [A/B Testing: Design the most fascinating advertisement on the website](https://github.com/aminrahimian/data-for-good/blob/main/ABTesting.ipynb)
-### 2.3 [Logistic Regression: Find and predict your target customers](https://github.com/aminrahimian/data-for-good/blob/main/AdClickLogisticRegression.ipynb)
-### 2.4 [Naive Bayes: Prevention is the panacea for maladies](https://github.com/aminrahimian/data-for-good/blob/main/Naive%20Bayes%20Heart%20Disease%20Prediction.ipynb)
-### 2.5 [K-Nearest Neighbors: What to watch next?](https://github.com/aminrahimian/data-for-good/blob/main/KNearestNeighborMovieRecommender.ipynb)
-### 2.6 [Decision Trees: Lost in the garden](https://github.com/aminrahimian/data-for-good/blob/main/PADrugOverdoseOutcomes(Desicion%20Tree).ipynb)
+### 2.1 [Linear Regression: How do banks determine one's mortgage interest rate?](https://github.com/aminrahimian/data-for-good/blob/main/linear-regression-mortgage.ipynb)
+### 2.2 [A/B Testing: Design the most fascinating advertisement on the website](https://github.com/aminrahimian/data-for-good/blob/main/ab-testing.ipynb)
+### 2.3 [Logistic Regression: Find and predict your target customers](https://github.com/aminrahimian/data-for-good/blob/main/ad-click-logistic-regression.ipynb)
+### 2.4 [Naive Bayes: Prevention is the panacea for maladies](https://github.com/aminrahimian/data-for-good/blob/main/naive-bayes-heart-disease-prediction.ipynb)
+### 2.5 [K-Nearest Neighbors: What to watch next?](https://github.com/aminrahimian/data-for-good/blob/main/knn-movie-recommender.ipynb)
+### 2.6 [Decision Trees: Lost in the garden](https://github.com/aminrahimian/data-for-good/blob/main/padrug-overdose-outcomes-decisiontree.ipynb)
 ### 2.7 Word Embeddings and SVM
-> 2.7.1 [Man is to Computer Programmer as Woman is to Homemaker?](https://github.com/aminrahimian/data-for-good/blob/main/Word%20Embeddings%20and%20SVM.ipynb)
+> 2.7.1 [Man is to Computer Programmer as Woman is to Homemaker?](https://github.com/aminrahimian/data-for-good/blob/main/word-embeddings-and-svm.ipynb)
 
-> 2.7.2 [The Digital Auction](https://github.com/aminrahimian/data-for-good/blob/main/The%20Spring-up%20and%20the%20prosperity%20of%20the%20digital%20economy.ipynb)
-### 2.8 [Sentiment Analysis, Transformers and The most human human](https://github.com/aminrahimian/data-for-good/blob/main/SentimentAnalysis.ipynb)
-### 2.9 [Deep Learning and Machine Bias](https://github.com/aminrahimian/data-for-good/blob/main/Artificial%20Neural%20Network.ipynb)
-### 2.10 [GANs, AlphaZero, and DALL.E](https://github.com/aminrahimian/data-for-good/blob/main/GAN_Tutorial.ipynb)
+> 2.7.2 [The Digital Auction](https://github.com/aminrahimian/data-for-good/blob/main/the-springup-and-prosperity-of-thedigital-economy.ipynb)
+### 2.8 [Sentiment Analysis, Transformers and The most human human](https://github.com/aminrahimian/data-for-good/blob/main/sentiment-analysis.ipynb)
+### 2.9 [Deep Learning and Machine Bias](https://github.com/aminrahimian/data-for-good/blob/main/artificial-neural-network.ipynb)
+### 2.10 [GANs, AlphaZero, and DALL.E](https://github.com/aminrahimian/data-for-good/blob/main/gan-tutorial.ipynb)
 ## Part 3: Society and Ethics
 
 ### 3.1 Privacy
