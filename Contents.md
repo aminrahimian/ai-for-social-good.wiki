@@ -1,7 +1,7 @@
 # Contents
 ## Part 1: Introduction and Preparation
 ### 1.1 Background Introduction
-### 1.2 [Check equipment before our journey: The tutorials on the prerequisites of computer setups](https://github.com/aminrahimian/data-for-good/blob/main/Check%20Setup.ipynb)
+### 1.2 [Check equipment before our journey: The tutorials on the prerequisites of computer setups](https://github.com/aminrahimian/data-for-good/blob/main/check-setup.ipynb)
 ## Part 2: Begin Algorithms as a Data Scientist
 ### 2.1 [Linear Regression: How do banks determine one's mortgage interest rate?](https://github.com/aminrahimian/data-for-good/blob/main/linear-regression-mortgage.ipynb)
 ### 2.2 [A/B Testing: Design the most fascinating advertisement on the website](https://github.com/aminrahimian/data-for-good/blob/main/ab-testing.ipynb)
