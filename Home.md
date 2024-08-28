@@ -1,7 +1,7 @@
 # Welcome to IE1171 *Data for Social Good*!
 
 The [Year of Data and Society](https://www.yearofdataandsociety.pitt.edu/) at the University of Pittsburgh has supported the development of this new engineering technical elective, called “Data for Social Good”, listed under the industrial engineering curriculum as IE-1171. The new curriculum engages students in a critical study of contemporary topics at the intersection of AI, data and society from three perspectives: (i) essence of data, (ii) AI in fabrics of society, and (iii) algorithms in the wild. The course also covers topics in media, economy, law and ethics. Modules on algorithmic bias, data privacy, and data ethics are openly licensed and available on GitHub for adoption and adaptation:
-* Rahimian, A., Kamara, N., & Xing, Z. (2022). Data for Social Good: [http://d-scholarship.pitt.edu/43094/](http://d-scholarship.pitt.edu/43094/
+* Rahimian, A., Kamara, N., & Xing, Z. (2022). Data for Social Good: http://d-scholarship.pitt.edu/43094/
 * https://github.com/aminrahimian/data-for-good/wiki   
 
 In this course, you will learn to apply machine learning (ML) techniques for data-driven decision making in real-world contexts. We will walk you through modules from easy to more advanced ones and think through the ethical and societal consequences of ML-based decision making in each context. If you are not familiar with machine learning, don't panic! We will learn as we go. The tutorial will guide you to master ML in practice, instead of focusing on the mathematical foundations behind it!
